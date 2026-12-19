@@ -1,0 +1,173 @@
+<resources>
+    <string name="app_name">J.A.R.V.I.S.</string>
+    <string name="app_subtitle">LOCAL VOICE CORE</string>
+
+    <!-- Navigation -->
+    <string name="nav_core">Core</string>
+    <string name="nav_comms">Comms</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Core / Home Status -->
+    <string name="status_idle">STANDBY</string>
+    <string name="status_listening">LISTENING</string>
+    <string name="status_processing">PROCESSING</string>
+    <string name="status_speaking">SPEAKING</string>
+    <string name="status_error">ATTENTION</string>
+    <string name="status_permission_needed">MIC REQUIRED</string>
+
+    <string name="core_mode_badge">VOICE INTERFACE · V1</string>
+    <string name="core_subtitle_idle">Tap the orb or microphone to begin voice input</string>
+    <string name="core_subtitle_listening">Speak clearly into your microphone…</string>
+    <string name="core_subtitle_processing">Logging transcript in local voice core…</string>
+    <string name="core_subtitle_speaking">Voice output active via Android TTS</string>
+    <string name="core_subtitle_permission">Microphone access is required for voice input</string>
+
+    <string name="orb_cd_idle">Start voice input</string>
+    <string name="orb_cd_listening">Stop listening</string>
+    <string name="orb_cd_speaking">Stop speaking</string>
+
+    <string name="home_latest_exchange">LATEST TRANSMISSION</string>
+    <string name="home_open_comms">Open Comms</string>
+    <string name="home_empty_hint">Say \"status\" or \"hello\", or type any message to test speech output.</string>
+    <string name="home_modules_title">SYSTEM ARCHITECTURE</string>
+
+    <!-- Quick diagnostic chips on Home -->
+    <string name="quick_status">Status</string>
+    <string name="quick_voice_test">Voice Test</string>
+    <string name="quick_capabilities">Capabilities</string>
+    <string name="quick_status_prompt">System status</string>
+    <string name="quick_voice_test_prompt">Hello, test voice output</string>
+    <string name="quick_capabilities_prompt">What can you do?</string>
+
+    <!-- Module labels -->
+    <string name="module_voice">Voice I/O</string>
+    <string name="module_ai">AI Core</string>
+    <string name="module_memory">Memory</string>
+    <string name="module_automation">Automation</string>
+    <string name="module_state_active">ACTIVE</string>
+    <string name="module_state_standby">STANDBY</string>
+    <string name="module_state_partial">PARTIAL</string>
+    <string name="module_state_offline">UNAVAILABLE</string>
+
+    <!-- Chat / Comms -->
+    <string name="comms_title">COMMS CHANNEL</string>
+    <string name="comms_clear">Clear log</string>
+    <string name="comms_clear_title">Clear conversation log?</string>
+    <string name="comms_clear_body">This removes all messages from the current local session. Your language and voice settings remain saved.</string>
+    <string name="comms_confirm_clear">Clear</string>
+    <string name="comms_cancel">Cancel</string>
+    <string name="comms_empty_title">Local Voice Link Ready</string>
+    <string name="comms_empty_body">Use the microphone or message field below. This v1 interface provides live speech recognition and text-to-speech output without simulated AI or fake command execution.</string>
+    <string name="comms_notice_banner">Local Voice Core v1 — no cloud AI or device automation is connected yet. Messages are handled transparently on-device.</string>
+    <string name="sender_user">YOU</string>
+    <string name="sender_assistant">J.A.R.V.I.S.</string>
+    <string name="tag_local_core">LOCAL CORE</string>
+    <string name="tag_echo">VOICE ECHO</string>
+    <string name="tag_diagnostic">DIAGNOSTIC</string>
+    <string name="tag_system">SYSTEM</string>
+    <string name="tag_voice_input">VOICE</string>
+    <string name="tag_text_input">TEXT</string>
+
+    <string name="action_speak">Speak message</string>
+    <string name="action_stop_speaking">Stop speaking</string>
+    <string name="action_copy">Copy message</string>
+    <string name="copied_feedback">Copied to clipboard</string>
+
+    <!-- Composer -->
+    <string name="composer_hint">Transmit a message…</string>
+    <string name="composer_hint_listening">Listening…</string>
+    <string name="composer_mic_cd">Voice input</string>
+    <string name="composer_mic_stop_cd">Stop listening</string>
+    <string name="composer_send_cd">Send message</string>
+
+    <!-- Settings -->
+    <string name="settings_title">SYSTEM SETTINGS</string>
+    <string name="settings_section_language">LANGUAGE &amp; DIRECTION</string>
+    <string name="settings_language_system">System</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_ar">العربية</string>
+    <string name="settings_language_desc">Switches app language, typography, and RTL/LTR layout direction immediately.</string>
+
+    <string name="settings_section_stt">SPEECH RECOGNITION</string>
+    <string name="settings_stt_locale">Recognition Language</string>
+    <string name="settings_mic_permission">Microphone Permission</string>
+    <string name="settings_permission_granted">Granted</string>
+    <string name="settings_permission_missing">Required</string>
+    <string name="settings_grant_permission">Grant</string>
+    <string name="settings_open_app_settings">Open Settings</string>
+    <string name="settings_stt_engine">Recognizer Service</string>
+    <string name="settings_stt_available">Available on device</string>
+    <string name="settings_stt_unavailable">Not available on this device</string>
+
+    <string name="settings_section_tts">VOICE OUTPUT (TTS)</string>
+    <string name="settings_tts_status">Synthesis Engine</string>
+    <string name="settings_tts_ready">Ready</string>
+    <string name="settings_tts_initializing">Initializing…</string>
+    <string name="settings_tts_missing_lang">Language pack not installed</string>
+    <string name="settings_tts_error">Unavailable</string>
+    <string name="settings_auto_speak">Auto-speak responses</string>
+    <string name="settings_auto_speak_desc">Automatically read assistant replies aloud via Android TTS.</string>
+    <string name="settings_echo_mode">Voice echo test mode</string>
+    <string name="settings_echo_mode_desc">Read back your exact spoken or typed message to test voice output.</string>
+    <string name="settings_speech_rate">Speech Rate</string>
+    <string name="settings_speech_pitch">Voice Pitch</string>
+    <string name="settings_voice_select">Installed Voice</string>
+    <string name="settings_voice_default">System Default</string>
+    <string name="settings_voice_none">No device voices reported for this locale</string>
+    <string name="settings_test_voice">Test Voice</string>
+    <string name="settings_stop_voice">Stop Voice</string>
+    <string name="settings_test_sample">J.A.R.V.I.S. local voice synthesis online. Speech output is calibrated and ready.</string>
+
+    <string name="settings_section_interface">INTERFACE</string>
+    <string name="settings_haptics">Haptic feedback</string>
+    <string name="settings_haptics_desc">Subtle tactile pulse on orb, mic, and send controls.</string>
+    <string name="settings_grid">Holographic grid backdrop</string>
+    <string name="settings_grid_desc">Show subtle geometric HUD grid behind screens.</string>
+
+    <string name="settings_section_modules">MODULAR ARCHITECTURE</string>
+    <string name="settings_modules_footer">This first version embeds zero API keys, runs no cloud AI, and never simulates command execution. Future AI, memory, and device automation plugins attach directly to these core interfaces.</string>
+    <string name="settings_module_voice_desc">Android SpeechRecognizer &amp; TextToSpeech wired and active.</string>
+    <string name="settings_module_ai_desc">Interface ready (AssistantEngine) — awaiting future AI provider.</string>
+    <string name="settings_module_memory_desc">Interface ready (MemoryStore) — session-only in-memory log active.</string>
+    <string name="settings_module_automation_desc">Interface ready (DeviceAutomationBridge) — no actions executed in v1.</string>
+
+    <!-- Permission & Speech Errors -->
+    <string name="error_mic_denied">Microphone permission was denied. Enable it in Settings to use voice input.</string>
+    <string name="error_stt_unavailable">Inline speech service is unavailable on this device. Try System Voice Input or check Google Speech Services.</string>
+    <string name="error_stt_no_match">No speech detected. Please speak clearly and try again.</string>
+    <string name="error_stt_timeout">Listening timed out before speech was detected.</string>
+    <string name="error_stt_network">Speech recognition needs internet or an offline speech pack.</string>
+    <string name="error_stt_audio">Audio recording error. Check that the microphone is available and not in use.</string>
+    <string name="error_stt_busy">Speech recognizer is busy. Wait a moment and retry.</string>
+    <string name="error_stt_client">Speech client error. Trying system voice dialog or retrying may help.</string>
+    <string name="error_stt_server">Speech server error. Check connection or try again.</string>
+    <string name="error_stt_language">This speech language pack is not installed or supported by the recognizer.</string>
+    <string name="error_stt_rate_limit">Too many speech requests. Wait a moment and try again.</string>
+    <string name="error_stt_generic">Speech recognition error. Please try again or use System Voice Input.</string>
+    <string name="error_tts_unavailable">Text-to-speech engine is not available on this device. Open TTS Settings to verify an engine is enabled.</string>
+    <string name="error_tts_language_missing">No installed TTS voice found for this language. Install the voice pack in TTS Settings.</string>
+    <string name="error_tts_initializing">Voice engine is still starting up. Your message will speak shortly.</string>
+    <string name="error_tts_muted">Media volume is muted (0%). Turn up media volume to hear J.A.R.V.I.S.</string>
+    <string name="error_tts_empty">No text available to speak.</string>
+
+    <!-- Voice recovery actions -->
+    <string name="action_system_mic">Use System Mic</string>
+    <string name="action_tts_settings">TTS Settings</string>
+    <string name="action_install_voices">Install Voices</string>
+    <string name="settings_tts_engine_name">Active Engine</string>
+    <string name="settings_media_volume">Media Volume</string>
+    <string name="settings_media_muted">Muted — turn up volume</string>
+    <string name="settings_stt_system_dialog">Launch System Voice Input</string>
+
+    <!-- Assistant Honest Local Responses -->
+    <string name="welcome_message">J.A.R.V.I.S. local voice core initialized. Speech input and voice output are ready for testing. Cloud AI reasoning, persistent memory, and device automation are currently on standby for future modules.</string>
+    <string name="reply_status_format">Local system diagnostic complete.\n• Voice Input (STT): %1$s\n• Voice Output (TTS): %2$s\n• Active Locale: %3$s\n• AI Reasoning: Standby (not connected)\n• Memory Store: Session-only\n• Device Automation: Standby (no actions executed)</string>
+    <string name="reply_capabilities">In version 1, I operate strictly as a local voice interface:\n• Live speech-to-text recognition\n• Adjustable Android text-to-speech output\n• Full English and Arabic (RTL) switching\n• Modular architecture ready for future AI, memory, and automation\n\nI do not simulate AI intelligence or execute external device commands yet.</string>
+    <string name="reply_greeting">Online and standing by. Your local voice interface is active—speak or type any message to test recognition and voice output, or ask for \"status\" to inspect connected modules.</string>
+    <string name="reply_echo_prefix">Voice echo: %1$s</string>
+    <string name="reply_unconnected_format">Message received: \"%1$s\"\n\nNo AI model or device automation module is connected in this v1 build, so no reasoning or external action was executed. Your message is logged locally and can be played back using Text-to-Speech.</string>
+    <string name="reply_command_blocked_format">Request noted: \"%1$s\"\n\nDevice automation is on standby in v1. I have not executed this command or altered any device setting.</string>
+    <string name="diag_ready">Ready</string>
+    <string name="diag_unavailable">Unavailable</string>
+    <string name="diag_perm_needed">Mic permission needed</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "J.A.R.V.I.S.",
+  "description": "A futuristic Iron Man JARVIS-inspired Android voice assistant interface with animated holographic orb, bilingual English and Arabic RTL support, Android speech recognition, and text-to-speech.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

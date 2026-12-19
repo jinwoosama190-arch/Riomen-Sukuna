@@ -1,0 +1,173 @@
+<resources>
+    <string name="app_name">J.A.R.V.I.S.</string>
+    <string name="app_subtitle">النواة الصوتية المحلية</string>
+
+    <!-- Navigation -->
+    <string name="nav_core">النواة</string>
+    <string name="nav_comms">المحادثة</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Core / Home Status -->
+    <string name="status_idle">في وضع الاستعداد</string>
+    <string name="status_listening">جارٍ الاستماع</string>
+    <string name="status_processing">جارٍ التسجيل</string>
+    <string name="status_speaking">جارٍ التحدث</string>
+    <string name="status_error">تنبيه</string>
+    <string name="status_permission_needed">يلزم إذن الميكروفون</string>
+
+    <string name="core_mode_badge">واجهة صوتية · الإصدار 1</string>
+    <string name="core_subtitle_idle">اضغط على الدائرة أو زر الميكروفون لبدء الإدخال الصوتي</string>
+    <string name="core_subtitle_listening">تحدث بوضوح في الميكروفون…</string>
+    <string name="core_subtitle_processing">يتم تسجيل النص في النواة المحلية…</string>
+    <string name="core_subtitle_speaking">الإخراج الصوتي نشط عبر محرك النطق</string>
+    <string name="core_subtitle_permission">مطلوب السماح بالميكروفون لتفعيل الإدخال الصوتي</string>
+
+    <string name="orb_cd_idle">بدء الإدخال الصوتي</string>
+    <string name="orb_cd_listening">إيقاف الاستماع</string>
+    <string name="orb_cd_speaking">إيقاف التحدث</string>
+
+    <string name="home_latest_exchange">آخر رسالة</string>
+    <string name="home_open_comms">فتح المحادثة</string>
+    <string name="home_empty_hint">قل «الحالة» أو «مرحبا»، أو اكتب أي رسالة لاختبار النطق الصوتي.</string>
+    <string name="home_modules_title">بنية النظام</string>
+
+    <!-- Quick diagnostic chips on Home -->
+    <string name="quick_status">الحالة</string>
+    <string name="quick_voice_test">اختبار الصوت</string>
+    <string name="quick_capabilities">الإمكانيات</string>
+    <string name="quick_status_prompt">حالة النظام</string>
+    <string name="quick_voice_test_prompt">مرحبا، اختبار الإخراج الصوتي</string>
+    <string name="quick_capabilities_prompt">ماذا تستطيع أن تفعل؟</string>
+
+    <!-- Module labels -->
+    <string name="module_voice">الصوت</string>
+    <string name="module_ai">نواة الذكاء</string>
+    <string name="module_memory">الذاكرة</string>
+    <string name="module_automation">الأتمتة</string>
+    <string name="module_state_active">نشط</string>
+    <string name="module_state_standby">استعداد</string>
+    <string name="module_state_partial">جزئي</string>
+    <string name="module_state_offline">غير متاح</string>
+
+    <!-- Chat / Comms -->
+    <string name="comms_title">قناة التواصل</string>
+    <string name="comms_clear">مسح السجل</string>
+    <string name="comms_clear_title">مسح سجل المحادثة؟</string>
+    <string name="comms_clear_body">سيؤدي ذلك إلى حذف الرسائل من الجلسة المحلية الحالية فقط. ستبقى إعدادات اللغة والصوت محفوظة.</string>
+    <string name="comms_confirm_clear">مسح</string>
+    <string name="comms_cancel">إلغاء</string>
+    <string name="comms_empty_title">الرابط الصوتي المحلي جاهز</string>
+    <string name="comms_empty_body">استخدم الميكروفون أو حقل الكتابة بالأسفل. يوفّر هذا الإصدار الأول التعرف على الصوت وتحويل النص إلى كلام دون محاكاة للذكاء الاصطناعي أو ادعاء تنفيذ أوامر غير منفّذة.</string>
+    <string name="comms_notice_banner">النواة الصوتية المحلية v1 — لم يتم ربط ذكاء اصطناعي سحابي أو أتمتة للنظام بعد. تتم معالجة الرسائل محليًا وبشفافية.</string>
+    <string name="sender_user">أنت</string>
+    <string name="sender_assistant">J.A.R.V.I.S.</string>
+    <string name="tag_local_core">النواة المحلية</string>
+    <string name="tag_echo">صدى صوتي</string>
+    <string name="tag_diagnostic">تشخيص</string>
+    <string name="tag_system">النظام</string>
+    <string name="tag_voice_input">صوت</string>
+    <string name="tag_text_input">نص</string>
+
+    <string name="action_speak">تشغيل الصوت</string>
+    <string name="action_stop_speaking">إيقاف الصوت</string>
+    <string name="action_copy">نسخ الرسالة</string>
+    <string name="copied_feedback">تم النسخ إلى الحافظة</string>
+
+    <!-- Composer -->
+    <string name="composer_hint">أرسل رسالة…</string>
+    <string name="composer_hint_listening">جارٍ الاستماع…</string>
+    <string name="composer_mic_cd">إدخال صوتي</string>
+    <string name="composer_mic_stop_cd">إيقاف الاستماع</string>
+    <string name="composer_send_cd">إرسال الرسالة</string>
+
+    <!-- Settings -->
+    <string name="settings_title">إعدادات النظام</string>
+    <string name="settings_section_language">اللغة واتجاه الواجهة</string>
+    <string name="settings_language_system">النظام</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_ar">العربية</string>
+    <string name="settings_language_desc">يغيّر لغة التطبيق والخط واتجاه العرض (RTL/LTR) فورًا.</string>
+
+    <string name="settings_section_stt">التعرف على الصوت</string>
+    <string name="settings_stt_locale">لغة التعرف الصوتي</string>
+    <string name="settings_mic_permission">إذن الميكروفون</string>
+    <string name="settings_permission_granted">ممنوح</string>
+    <string name="settings_permission_missing">مطلوب</string>
+    <string name="settings_grant_permission">منح الإذن</string>
+    <string name="settings_open_app_settings">فتح الإعدادات</string>
+    <string name="settings_stt_engine">خدمة التعرف الصوتي</string>
+    <string name="settings_stt_available">متاحة على الجهاز</string>
+    <string name="settings_stt_unavailable">غير متاحة على هذا الجهاز</string>
+
+    <string name="settings_section_tts">الإخراج الصوتي (TTS)</string>
+    <string name="settings_tts_status">محرك النطق</string>
+    <string name="settings_tts_ready">جاهز</string>
+    <string name="settings_tts_initializing">جارٍ التهيئة…</string>
+    <string name="settings_tts_missing_lang">حزمة اللغة غير مثبتة</string>
+    <string name="settings_tts_error">غير متاح</string>
+    <string name="settings_auto_speak">قراءة الردود تلقائيًا</string>
+    <string name="settings_auto_speak_desc">تشغيل ردود المساعد صوتيًا تلقائيًا عبر محرك النطق في أندرويد.</string>
+    <string name="settings_echo_mode">وضع اختبار الصدى الصوتي</string>
+    <string name="settings_echo_mode_desc">إعادة قراءة رسالتك النصية أو الصوتية كما هي لاختبار جودة النطق.</string>
+    <string name="settings_speech_rate">سرعة النطق</string>
+    <string name="settings_speech_pitch">نبرة الصوت</string>
+    <string name="settings_voice_select">الصوت المثبّت</string>
+    <string name="settings_voice_default">الافتراضي للنظام</string>
+    <string name="settings_voice_none">لا توجد أصوات متاحة لهذه اللغة على الجهاز</string>
+    <string name="settings_test_voice">اختبار الصوت</string>
+    <string name="settings_stop_voice">إيقاف الصوت</string>
+    <string name="settings_test_sample">نظام جارفيس الصوتي المحلي جاهز. تم ضبط الإخراج الصوتي بنجاح.</string>
+
+    <string name="settings_section_interface">الواجهة</string>
+    <string name="settings_haptics">الاهتزاز التفاعلي</string>
+    <string name="settings_haptics_desc">استجابة لمسية خفيفة عند لمس النواة أو الميكروفون أو الإرسال.</string>
+    <string name="settings_grid">الشبكة الهولوغرافية الخلفية</string>
+    <string name="settings_grid_desc">إظهار خطوط هندسية خافتة في خلفية الشاشات.</string>
+
+    <string name="settings_section_modules">البنية المعيارية</string>
+    <string name="settings_modules_footer">لا يحتوي هذا الإصدار الأول على أي مفاتيح API، ولا يتصل بذكاء اصطناعي سحابي، ولا يحاكي تنفيذ الأوامر. يمكن ربط وحدات الذكاء والذاكرة والأتمتة لاحقًا مباشرة عبر هذه الواجهات.</string>
+    <string name="settings_module_voice_desc">تم ربط محرك التعرف على الصوت وتحويل النص إلى كلام في أندرويد وتفعيلهما.</string>
+    <string name="settings_module_ai_desc">الواجهة جاهزة (AssistantEngine) — بانتظار ربط مزوّد ذكاء اصطناعي مستقبلاً.</string>
+    <string name="settings_module_memory_desc">الواجهة جاهزة (MemoryStore) — سجل جلسة مؤقت في الذاكرة فقط.</string>
+    <string name="settings_module_automation_desc">الواجهة جاهزة (DeviceAutomationBridge) — لا يتم تنفيذ أوامر في الإصدار الأول.</string>
+
+    <!-- Permission & Speech Errors -->
+    <string name="error_mic_denied">تم رفض إذن الميكروفون. فعّله من إعدادات التطبيق لاستخدام الإدخال الصوتي.</string>
+    <string name="error_stt_unavailable">خدمة التعرف الصوتي المدمجة غير متاحة. جرّب إدخال صوت النظام أو فعّل خدمات Google الصوتية.</string>
+    <string name="error_stt_no_match">لم يتم التقاط كلام واضح. حاول التحدث بوضوح مرة أخرى.</string>
+    <string name="error_stt_timeout">انتهى وقت الاستماع قبل اكتشاف أي صوت.</string>
+    <string name="error_stt_network">يتطلب التعرف على الصوت اتصالًا بالإنترنت أو حزمة لغة دون اتصال.</string>
+    <string name="error_stt_audio">حدث خطأ في تسجيل الصوت. تأكد أن الميكروفون غير مستخدم من تطبيق آخر.</string>
+    <string name="error_stt_busy">خدمة التعرف الصوتي مشغولة حاليًا. انتظر لحظة وأعد المحاولة.</string>
+    <string name="error_stt_client">حدث خطأ في عميل الصوت. يمكنك استخدام نافذة الصوت في النظام.</string>
+    <string name="error_stt_server">حدث خطأ في خادم التعرف الصوتي. تحقق من الاتصال أو حاول مجددًا.</string>
+    <string name="error_stt_language">حزمة لغة التعرف الصوتي غير مثبتة أو غير مدعومة على هذا الجهاز.</string>
+    <string name="error_stt_rate_limit">طلبات كثيرة للتعرف الصوتي. انتظر لحظة وحاول مرة أخرى.</string>
+    <string name="error_stt_generic">حدث خطأ أثناء التعرف على الصوت. حاول مجددًا أو استخدم ميكروفون النظام.</string>
+    <string name="error_tts_unavailable">محرك تحويل النص إلى كلام غير متاح. افتح إعدادات TTS للتأكد من تفعيل المحرك.</string>
+    <string name="error_tts_language_missing">لا توجد حزمة صوت مثبّتة لهذه اللغة. ثبّتها من إعدادات TTS.</string>
+    <string name="error_tts_initializing">محرك الصوت قيد التشغيل حاليًا. سيتم النطق خلال لحظات.</string>
+    <string name="error_tts_muted">صوت الوسائط مكتوم (0%). ارفع صوت الوسائط لسماع J.A.R.V.I.S.</string>
+    <string name="error_tts_empty">لا يوجد نص لقراءته.</string>
+
+    <!-- Voice recovery actions -->
+    <string name="action_system_mic">ميكروفون النظام</string>
+    <string name="action_tts_settings">إعدادات TTS</string>
+    <string name="action_install_voices">تثبيت الأصوات</string>
+    <string name="settings_tts_engine_name">المحرك النشط</string>
+    <string name="settings_media_volume">صوت الوسائط</string>
+    <string name="settings_media_muted">مكتوم — ارفع الصوت</string>
+    <string name="settings_stt_system_dialog">تشغيل نافذة صوت النظام</string>
+
+    <!-- Assistant Honest Local Responses -->
+    <string name="welcome_message">تمت تهيئة نواة J.A.R.V.I.S. الصوتية المحلية. الإدخال الصوتي والإخراج الصوتي جاهزان للاختبار. وحدات الذكاء الاصطناعي السحابي والذاكرة الدائمة وأتمتة الجهاز في وضع الاستعداد للربط المستقبلي.</string>
+    <string name="reply_status_format">اكتمل التشخيص المحلي للنظام.\n• الإدخال الصوتي (STT): %1$s\n• الإخراج الصوتي (TTS): %2$s\n• اللغة النشطة: %3$s\n• نواة الذكاء الاصطناعي: استعداد (غير متصلة)\n• الذاكرة: مؤقتة للجلسة الحالية فقط\n• أتمتة الجهاز: استعداد (لا يتم تنفيذ أوامر)</string>
+    <string name="reply_capabilities">في هذا الإصدار الأول، أعمل كواجهة صوتية محلية فقط:\n• تحويل الكلام إلى نص مباشرة عبر أندرويد\n• نطق صوتي قابل للتخصيص عبر محرك TTS\n• دعم كامل للعربية (RTL) والإنجليزية\n• بنية معيارية جاهزة لوحدات الذكاء والذاكرة والأتمتة لاحقًا\n\nلا أقوم بمحاكاة الذكاء الاصطناعي أو ادعاء تنفيذ أوامر على الجهاز بعد.</string>
+    <string name="reply_greeting">النظام جاهز وفي وضع الاستعداد. الواجهة الصوتية المحلية نشطة — تحدث أو اكتب أي رسالة لاختبار التعرف والنطق الصوتي، أو اكتب «الحالة» لعرض الوحدات المتصلة.</string>
+    <string name="reply_echo_prefix">صدى صوتي: %1$s</string>
+    <string name="reply_unconnected_format">تم استلام الرسالة: «%1$s»\n\nلا يوجد نموذج ذكاء اصطناعي أو وحدة أتمتة متصلة في هذا الإصدار الأول، لذلك لم يتم إجراء أي تحليل ذكي أو تنفيذ إجراء خارجي. تم حفظ الرسالة محليًا في هذه الجلسة ويمكنك سماعها عبر النطق الصوتي.</string>
+    <string name="reply_command_blocked_format">تم تسجيل الطلب: «%1$s»\n\nوحدة أتمتة الجهاز في وضع الاستعداد حاليًا في الإصدار الأول. لم أقم بتنفيذ هذا الأمر أو تغيير أي إعداد على جهازك.</string>
+    <string name="diag_ready">جاهز</string>
+    <string name="diag_unavailable">غير متاح</string>
+    <string name="diag_perm_needed">يلزم إذن الميكروفون</string>
+</resources>
